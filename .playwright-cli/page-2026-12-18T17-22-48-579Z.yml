@@ -1,0 +1,70 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e9]:
+      - generic [ref=e10]: CodeLens
+      - generic [ref=e11]: JavaScript visualizer
+    - generic [ref=e13]:
+      - generic [ref=e16]: Lesson
+      - combobox "Lesson topic" [ref=e18] [cursor=pointer]:
+        - option "TDZ (let/const)" [selected]
+        - option "Hoisting (var vs let vs function)"
+        - option "Lexical scope"
+        - option "Closures"
+        - 'option "Loop: for with let"'
+        - 'option "Loop: for with var"'
+        - 'option "Loop: while counter"'
+        - option "Event Loop (sync → micro → macro)"
+    - generic [ref=e19]:
+      - generic [ref=e20]: Ready
+      - button "Run" [ref=e23]
+    - generic "Step controls" [ref=e27]:
+      - button "Prev" [disabled] [ref=e28]
+      - button "Play" [ref=e31]
+      - button "Next" [ref=e34]
+      - generic [ref=e37]: 1 / 6
+      - button "Reset steps" [ref=e39]: Reset
+  - main [ref=e42]:
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]: Editor
+            - generic [ref=e48]:
+              - button "main.js" [ref=e50]
+              - button "Add new page" [ref=e55]:
+                - generic [ref=e58]: New page
+            - generic [ref=e59]: Ctrl/? + Enter
+          - generic [ref=e60]: Loading editor…
+        - generic [ref=e64]:
+          - generic [ref=e65]: What's happening
+          - paragraph [ref=e66]: "Creation phase: function declarations are hoisted fully, `var` becomes undefined, and `let/const` stay in the TDZ until initialized."
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - heading "Console" [level=2] [ref=e71]
+            - generic [ref=e72]: Clean
+            - generic [ref=e73]:
+              - generic [ref=e74]:
+                - button "All" [pressed] [ref=e75]
+                - button "Errors" [ref=e76]
+                - button "Output" [ref=e77]
+              - button "Clear console" [disabled] [ref=e79]
+          - log [ref=e82]:
+            - generic [ref=e83]: Run your code to see output and errors here.
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "TDZ (let/const)" [level=2] [ref=e86]
+          - generic [ref=e87]: Live
+        - generic [ref=e89]:
+          - generic "Legend" [ref=e90]:
+            - generic [ref=e91]: TDZ (not usable yet)
+            - generic [ref=e93]: undefined
+            - generic [ref=e95]: has value
+          - generic [ref=e98]:
+            - heading "Global" [level=4] [ref=e100]
+            - generic [ref=e101]:
+              - generic [ref=e102]: "a: undefined"
+              - generic [ref=e103]: "b: ⚠️ TDZ"
+  - contentinfo [ref=e104]:
+    - generic [ref=e105]: Code space ready
+    - generic [ref=e107]: 1 file open
+    - generic [ref=e108]: Step 1 of 6
